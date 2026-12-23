@@ -663,3 +663,27 @@ footer .mt-20 .font-display {
   border-bottom: none !important;
   box-shadow: none !important;
 }
+
+/* Top bar alignment + readable brand name */
+[data-testid="site-nav"] > div:first-child {
+  align-items: center !important;
+}
+[data-testid="nav-logo"] {
+  display: flex !important; align-items: center !important; gap: 10px !important;
+  line-height: 1;
+}
+[data-testid="nav-logo"] img { display: block; flex: none; }
+[data-testid="nav-logo"] span {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 13px !important;
+  letter-spacing: 0.22em !important;
+  line-height: 1 !important;
+  white-space: nowrap;
+  transform: none !important;
+}
+[data-testid="site-nav"] nav { align-items: center !important; }
+[data-testid="site-nav"] .nav-link { line-height: 1 !important; padding: 6px 0; }
+[data-testid="site-nav"] > div:first-child > div:last-child {
+  align-items: center !important;
+}
