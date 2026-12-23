@@ -690,7 +690,7 @@ footer .mt-20 .font-display {
 
 /* Syne, gently condensed so it reads less stretched */
 .font-display {
-  transform: scaleX(0.92);
+  transform: scaleX(0.84);
   transform-origin: left center;
 }
 [data-testid="hero-headline"] { transform-origin: center; }
