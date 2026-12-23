@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8ightThreads — Page not found</title>
+  <link rel="icon" href="/favicon.png">
+  <style>
+    body { margin: 0; min-height: 100dvh; display: flex; align-items: center; justify-content: center;
+      background: #0b0b0b; color: #f5f1e8; text-align: center; padding: 24px;
+      font-family: Manrope, system-ui, -apple-system, sans-serif; }
+    .eyebrow { font-size: 11px; letter-spacing: .32em; text-transform: uppercase; opacity: .6; }
+    h1 { font-size: clamp(36px, 8vw, 60px); margin: 16px 0; line-height: 1.05; }
+    p { opacity: .8; line-height: 1.75; max-width: 480px; margin: 0 auto 30px; }
+    a.btn { display: inline-block; background: #f5f1e8; color: #000; text-decoration: none;
+      padding: 15px 30px; font-size: 11px; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; }
+  </style>
+  <script>
+    /* Old app routes (/shop, /product/…, /lookbook …) land here on GitHub
+       Pages. Send visitors to the matching section of the one-page store
+       instead of a dead end. */
+    (function () {
+      var path = location.pathname.replace(/\/+$/, '');
+      var params = new URLSearchParams(location.search);
+      var target = null;
+      if (path === '/shop') {
+        target = params.get('filter') === 'collections' ? '/#collections' : '/#shop';
+      } else if (path.indexOf('/product/') === 0) {
+        target = '/#product-' + path.slice('/product/'.length);
+      } else if (path === '/lookbook') target = '/#lookbook';
+      else if (path === '/about') target = '/#about';
+      else if (path === '/contact') target = '/#contact';
+      else if (path === '/wishlist') target = '/#wishlist';
+      else if (path === '/cart') target = '/#cart';
+      if (target) location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">8ightThreads</p>
+    <h1>This page moved different.</h1>
+    <p>The page you are looking for is not here anymore, but the collection is.</p>
+    <a class="btn" href="/#shop">Shop the collection</a>
+  </main>
+</body>
+</html>
