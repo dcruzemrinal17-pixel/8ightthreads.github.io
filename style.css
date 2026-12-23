@@ -657,3 +657,9 @@ footer .mt-20 .font-display {
 @media (max-width: 767px) {
   footer .mt-20 .font-display { font-size: 13.2vw !important; }
 }
+
+/* No hairline under the top bar while it blends with the picture */
+[data-testid="site-nav"]:not(.is-scrolled) {
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
