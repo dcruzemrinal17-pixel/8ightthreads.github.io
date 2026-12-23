@@ -687,3 +687,12 @@ footer .mt-20 .font-display {
 [data-testid="site-nav"] > div:first-child > div:last-child {
   align-items: center !important;
 }
+
+/* Syne, gently condensed so it reads less stretched */
+.font-display {
+  transform: scaleX(0.92);
+  transform-origin: left center;
+}
+[data-testid="hero-headline"] { transform-origin: center; }
+#collections h2, .cat-card h3 { transform-origin: left center; }
+footer .mt-20 .font-display { transform-origin: left center; }
