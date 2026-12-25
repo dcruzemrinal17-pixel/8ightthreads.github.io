@@ -696,3 +696,8 @@ footer .mt-20 .font-display {
 [data-testid="hero-headline"] { transform-origin: center; }
 #collections h2, .cat-card h3 { transform-origin: left center; }
 footer .mt-20 .font-display { transform-origin: left center; }
+
+/* WhatsApp floating button */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;align-items:center;gap:9px;background:#25d366;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 18px 13px 15px;border-radius:999px;box-shadow:0 10px 28px rgb(0 0 0/.35);transition:transform .2s ease}
+.wa-float:hover{transform:translateY(-2px)}
+@media (max-width:640px){.wa-float span{display:none}.wa-float{padding:14px}}
