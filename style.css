@@ -701,3 +701,27 @@ footer .mt-20 .font-display { transform-origin: left center; }
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;align-items:center;gap:9px;background:#25d366;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 18px 13px 15px;border-radius:999px;box-shadow:0 10px 28px rgb(0 0 0/.35);transition:transform .2s ease}
 .wa-float:hover{transform:translateY(-2px)}
 @media (max-width:640px){.wa-float span{display:none}.wa-float{padding:14px}}
+
+/* FAQ assistant */
+.faq-assistant{position:fixed;left:18px;bottom:18px;z-index:91;font-family:inherit}
+.faq-toggle{display:flex;align-items:center;gap:9px;background:#0d1016;color:#f5f1e8;border:1px solid rgb(245 241 232/.25);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 18px 13px 15px;border-radius:999px;cursor:pointer;box-shadow:0 10px 28px rgb(0 0 0/.35);transition:transform .2s ease}
+.faq-toggle:hover{transform:translateY(-2px)}
+.faq-panel{position:absolute;left:0;bottom:68px;width:min(340px,calc(100vw - 36px));background:#f5f1e8;color:#111;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgb(0 0 0/.45);display:flex;flex-direction:column}
+.faq-panel[hidden]{display:none}
+.faq-head{background:#0d1016;color:#f5f1e8;padding:16px 18px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.faq-head strong{display:block;font-size:15px;letter-spacing:.04em}
+.faq-head small{opacity:.65;font-size:11px}
+.faq-close{background:none;border:0;color:#f5f1e8;font-size:24px;line-height:1;cursor:pointer;padding:0}
+.faq-msgs{padding:16px;display:flex;flex-direction:column;gap:10px;max-height:300px;overflow-y:auto}
+.faq-msg{max-width:85%;padding:10px 13px;border-radius:14px;font-size:13.5px;line-height:1.55}
+.faq-bot{background:#fff;border:1px solid rgb(0 0 0/.08);border-bottom-left-radius:4px;align-self:flex-start}
+.faq-user{background:#0d1016;color:#f5f1e8;border-bottom-right-radius:4px;align-self:flex-end}
+.faq-quick{display:flex;flex-wrap:wrap;gap:7px;padding:0 16px 12px}
+.faq-quick button{background:#fff;border:1px solid rgb(0 0 0/.18);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:600;cursor:pointer}
+.faq-quick button:hover{background:#0d1016;color:#f5f1e8}
+.faq-form{display:flex;gap:8px;padding:0 16px 12px}
+.faq-form input{flex:1;border:1px solid rgb(0 0 0/.2);border-radius:999px;padding:11px 15px;font-size:13.5px;background:#fff;min-width:0}
+.faq-form button{background:#0d1016;color:#f5f1e8;border:0;border-radius:50%;width:42px;height:42px;cursor:pointer;flex:none}
+.faq-foot{padding:0 16px 14px;font-size:11.5px;opacity:.75}
+.faq-foot a{color:#111;font-weight:700}
+@media (max-width:640px){.faq-toggle span{display:none}.faq-toggle{padding:14px}.faq-msgs{max-height:260px}}
